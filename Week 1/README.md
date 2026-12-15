@@ -1,8 +1,6 @@
 # Week 1 – Internship Work
 
-This repository documents my technical learning, hands-on experiments, tool integrations, and troubleshooting activities completed during the first week of my internship.
-
-The work primarily focused on exploring **GodwinMix MCP integration** and **DeskVNC remote desktop connectivity**, with an emphasis on understanding how AI agents can interact with external applications and tools.
+The work for this week primarily focused on exploring **GodwinMix MCP integration** and **DeskVNC remote desktop connectivity**, with an emphasis on understanding how AI agents can interact with external applications and tools.
 
 ## Projects
 
